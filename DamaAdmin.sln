@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{4CA1D3F3-1CC5-4B09-984F-A9147ED5F754}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DamaAdmin.Web", "src\DamaAdmin.Web\DamaAdmin.Web.csproj", "{C624523F-FBA8-44E1-9F87-3FFC557D9FD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DamaAdmin.Api", "src\DamaAdmin.Api\DamaAdmin.Api.csproj", "{3366AFC3-8F36-4872-BCD3-834A719E0B54}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C624523F-FBA8-44E1-9F87-3FFC557D9FD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C624523F-FBA8-44E1-9F87-3FFC557D9FD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C624523F-FBA8-44E1-9F87-3FFC557D9FD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C624523F-FBA8-44E1-9F87-3FFC557D9FD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3366AFC3-8F36-4872-BCD3-834A719E0B54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3366AFC3-8F36-4872-BCD3-834A719E0B54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3366AFC3-8F36-4872-BCD3-834A719E0B54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3366AFC3-8F36-4872-BCD3-834A719E0B54}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C624523F-FBA8-44E1-9F87-3FFC557D9FD5} = {4CA1D3F3-1CC5-4B09-984F-A9147ED5F754}
+		{3366AFC3-8F36-4872-BCD3-834A719E0B54} = {4CA1D3F3-1CC5-4B09-984F-A9147ED5F754}
+	EndGlobalSection
+EndGlobal
